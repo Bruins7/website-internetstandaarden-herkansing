@@ -1,0 +1,182 @@
+/* body */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #CFC6A9;
+    width: 70%;
+    margin: 0 auto;
+    margin-bottom: 80px;
+}
+
+/* main */
+
+main section {
+    margin-bottom: 60px;
+}
+
+/* eerste pagina */
+
+main section:nth-of-type(2) {
+    display: flex;
+}
+
+main section:nth-of-type(2) a {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+    margin-left: -40px;
+}
+
+main section:nth-of-type(2) a img {
+    width: 50px;
+    height: auto;
+}
+
+main section:nth-of-type(2) > img {
+    margin-left: 8em;
+    max-width: 26%;    /* van een klasgenoot */
+    height: fit-content;    /* van ChatGPT */
+    margin-top: 1.5em;
+    border-radius: 1em;
+}
+
+main section:nth-of-type(3) {
+    display: flex;
+}
+
+main section:nth-of-type(3) ul {
+    list-style-type: disc;    /* van ChatGPT */
+}
+
+main section:nth-of-type(3) img {
+    max-width: 23%;    /* van een klasgenoot */
+    height: fit-content;    /* van ChatGPT */
+    margin-top: 5.5em;
+    margin-left: 2em;
+    border-radius: 1em;
+}
+
+/* tweede pagina */
+
+main > article img {
+    height: 400px;
+    width: auto;
+    margin-bottom: 15px;
+    border-radius: 1em;
+}
+
+main.team {
+    display: flex;
+    gap: 100px;
+}
+
+/* derde pagina */
+
+main section:nth-of-type(1) article {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+main section:nth-of-type(1) article img {
+    width: 200px;
+    height: auto;
+    border-radius: 0.5em;
+}
+
+/* tekst */
+
+h1,
+h2,
+h3 {
+    font-family: "Courier New", Courier, monospace;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 900px;    /* van ChatGPT */
+    line-height: 1.5;    /* van ChatGPT */
+}
+
+/* nav */
+
+nav {
+    margin-top: 40px;
+    background-color: #d4bb9d;
+    padding: 1em;
+    border-radius: 3em;
+}
+
+nav a {
+    color: black;
+    border: 2px solid #BB8C6E;
+    padding: 0.7em;
+    border-radius: 10em;
+    text-decoration: none;
+    background: #D1B99F;
+    transition: background-color 0.3s, color 0.3s;    /* van ChatGPT */
+}
+
+nav a:hover {
+    background-color: #BB8C6E;
+}
+
+nav a.actievepagina {
+    background-color: #BB8C6E;
+}
+
+nav ul {
+    gap: 150px;
+    justify-content: center;
+}
+
+/* header */
+
+header ul {
+    display: flex;
+}
+
+header > div {
+    display: flex;
+    gap: 2em;
+    margin-top: 3em;
+    margin-bottom: 3em;
+}
+
+header div img {
+    width: 200px;
+    height: auto;
+}
+
+.introductie {
+    flex-direction: column;
+}
+
+/* footer */
+
+footer {
+    background-color: #d4bb9d;
+    border-radius: 1em;
+    padding: 1em;
+}
+
+footer img {
+    width: 50px;
+    height: auto;
+}
+
+footer ul a {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+    margin-left: -40px;
+}
+
+/* algemene opmaak */
+
+ul {
+    list-style-type: none;
+    line-height: 1.5;    /* van ChatGPT */
+}
